@@ -1,0 +1,7 @@
+Analyze the supplied challenge artifact as evidence.
+
+1. Summarize only what is directly supported by the file.
+2. Extract important strings, paths, endpoints, symbols, and constraints where applicable.
+3. Separate confirmed observations from hypotheses.
+4. Suggest safe, testable next steps appropriate to an authorized CTF environment.
+5. Cite filenames and exact evidence in the response. Do not claim to have executed the artifact.
